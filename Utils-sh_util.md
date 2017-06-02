@@ -61,3 +61,5 @@ This file is not much changed from the original version for legacy compatibility
 
 ## Override ##
  * Derma_StringRequest( strTitle, strText, strDefaultText, fnEnter, fnCancel, strButtonText, strButtonCancelText )
+
+A function that overrides the original. The functionality is the same, but the design has changed.

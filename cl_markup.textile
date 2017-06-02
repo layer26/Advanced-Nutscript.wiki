@@ -1,3 +1,0 @@
-# cl_markup
-
-# Functions

@@ -2,5 +2,5 @@
 
 # Util List
  * [[sh_util|Utils sh_util]]
- * [[utils/sh_advutil|Utils utils/sh_advutil]]
- * [[utils/cl_advutil|Utils utils/cl_advutil]]
+ * [[utils/sh_advutil|Utils advutil#share]]
+ * [[utils/cl_advutil|Utils advutil#client]]

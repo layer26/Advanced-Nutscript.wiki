@@ -6,10 +6,17 @@ These utility functions are only used in AdvNS, and the code that uses this util
 # Functions #
 ## Share ##
  * AdvNut.util.GetPlayerTraceEntity(client)
-	
+   * Returns the entity that the player is reporting. If there is no view entity, returns nil.
+   * Arguments: Players
+   * Returns: Entity
  * AdvNut.util.CreateIdentifier(subIdentifier, caller)	
-
+   * This function is used to generate identifiers.
+   * Arguments: sub identifier, caller
+   * Returns: the generated identifier
  * AdvNut.util.LoadCachedConfigs()
+   * Calls the settings stored in the cache.
+   * Arguments: None
+   * Returns: None
 
  * AdvNut.util.DrawOutline(panel, th, color)
 

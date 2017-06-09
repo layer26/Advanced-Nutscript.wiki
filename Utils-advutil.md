@@ -11,8 +11,8 @@ These utility functions are only used in AdvNS, and the code that uses this util
    * Returns: Entity
  * AdvNut.util.CreateIdentifier(subIdentifier, caller)	
    * This function is used to generate identifiers.
-   * Arguments: sub identifier, caller
-   * Returns: the generated identifier
+   * Arguments: Sub identifier, Caller
+   * Returns: The generated identifier
  * AdvNut.util.LoadCachedConfigs()
    * Calls the settings stored in the cache.
    * Arguments: None

@@ -1,4 +1,4 @@
-# utils/sh_advutil and utils/cl_advutil #
+# utils/sh_advutil, utils/cl_advutil #
 AdvNS extension utility functions.
 
 These utility functions are only used in AdvNS, and the code that uses this utility function does not guarantee compatibility with existing NS 1.0.

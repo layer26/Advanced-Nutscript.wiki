@@ -19,10 +19,19 @@ These utility functions are only used in AdvNS, and the code that uses this util
    * Returns: None
 
  * AdvNut.util.DrawOutline(panel, th, color)
+   * Draw an outline on the panel.
+   * Arguments : Panel, Thickness, Color
+   * Returns : None
 
  * AdvNut.util.DrawBackgroundBlur(panel)
+   * Draw a background blur on the panel.
+   * Arguments : Panel
+   * Returns : None
 
  * AdvNut.util.RemoveBackgroundBlur(panel)
+   * Clears the background blur drawn on the panel.
+   * Arguments : Panel
+   * Returns : None
 
  * AdvNut.util.GetScreenScaleFontSize(fontSize)
 
